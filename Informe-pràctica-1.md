@@ -1,0 +1,2 @@
+A la pràctica 1 hem crear un compte de Github i creat una carpeta al public html de jocs web al bas amb la pagina web que ens proporcionen. 
+Per a obtenir el personal access token hem anat a Settings>Developer settings i a l'apartat de personal access tokens hem anat a Tokens(classic). Un cop aquí, hem generat un nou token amb el noum login Github i hem validat la casella de repos. Un cop creat ens ha donat un codi, aquest s'ha copiat i l'hem guardat al BAS.
