@@ -61,6 +61,8 @@ En el html es mostrarà una taula ordenada per puntuació de forma descendent, t
 Per a guardar partida he creat un objecte partida per a cada mode de joc, dins d'aquest guarda la informació necessària per a poder carregar-la més endavant. 
 També he fet una funció fora del create, d'aquesta manera la podré cridar quan vulgui. En aquest cas he creat un nou boto de guardat amb phaser que al ser premut executa aquesta funció de save. 
 
+Per a poder guardar a sobre d'una partida ja prèviament guardada, agafa el array de Local storage i cerco el id de la partida actual, si aquesta existeix sobreescric el array. Altrament es fa un push en el array i al finalitzar sobreescric el array de partides del local storage. 
+
 ### Mode 1
 Guardo l'array de cartes final, score, username, encerts, configuració i un array amb el id de les cartes i si s'han completat o no. 
 Per a poder fer auqest array he consultat les cartes 'back' d'un en un per a comprovar si estaven actives, aixi ha quedat el codi: 
